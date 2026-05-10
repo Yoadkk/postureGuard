@@ -1,0 +1,55 @@
+:root {
+  font-family: 'Avenir Next', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #10212c;
+  background:
+    radial-gradient(circle at top, rgba(95, 227, 186, 0.18), transparent 25%),
+    linear-gradient(180deg, #f2f7f4 0%, #f7f0e5 52%, #eef3f7 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --heading: #10212c;
+  --muted: #51616b;
+  --muted-strong: #32515f;
+  --border: rgba(16, 33, 44, 0.1);
+  --panel-bg: rgba(255, 255, 255, 0.88);
+  --soft-bg: rgba(16, 33, 44, 0.045);
+  --accent: #5fe3ba;
+  --panel-shadow:
+    0 14px 40px rgba(16, 33, 44, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Iowan Old Style', 'Palatino Linotype', serif;
+  font-weight: 700;
+}
+
+p {
+  margin: 0;
+}
