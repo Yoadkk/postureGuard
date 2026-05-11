@@ -317,7 +317,7 @@ function App() {
       <section className="hero-panel">
         <div className="hero-copy">
           <p className="eyebrow">PostureGuard</p>
-          <h1>Local webcam posture coach for desk work.</h1>
+          <h1>Keep your posture straight.</h1>
           <p className="hero-text">
             PostureGuard runs fully in your browser, estimates your pose on the
             device, and plays a short beep only after bad posture persists.
@@ -494,15 +494,13 @@ function App() {
           <section className="panel note-panel">
             <div className="panel-header">
               <div>
-                <p className="panel-eyebrow">Important</p>
-                <h2>Not medical advice</h2>
+                <p className="panel-eyebrow">@yoadkk</p>
+                <h2>DISCLAIMER</h2>
               </div>
             </div>
 
             <p className="panel-text">
-              This MVP uses simple webcam heuristics and can miss nuanced posture
-              issues. It is a lightweight desk reminder, not a diagnosis or
-              medical recommendation.
+              This is a fun project created by Yoad Klein because he can not keep his back straight
             </p>
           </section>
         </div>
